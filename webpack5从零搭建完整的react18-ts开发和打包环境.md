@@ -1,4 +1,3 @@
-# webpack5从零搭建完整的react18 ts开发和打包环境
 
 ## 初始化项目
 1. 在开始webpack配置之前，先手动初始化一个基本的react+ts项目，新建项目文件夹react18-webpack5-ts, 在目录下执行
