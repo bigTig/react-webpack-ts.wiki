@@ -9,8 +9,7 @@
 
 > 区分项目接口环境可以自定义一个环境变量`process.env.BASE_ENV` , 设置环境变量可以借助`cross-env`和`webpack.DefinePlugin`来设置。
 
-> cross-env：兼容各系统的设置环境变量的包
-webpack.DefinePlugin：webpack内置的插件,可以为业务代码注入环境变量
+> cross-env：兼容各系统的设置环境变量的包webpack.DefinePlugin：webpack内置的插件,可以为业务代码注入环境变量
 
 2. 安装cross-env
 
@@ -18,7 +17,7 @@ webpack.DefinePlugin：webpack内置的插件,可以为业务代码注入环境�
 npm i cross-env -D
 ```
 
-> 修改package.json的scripts脚本字段,删除原先的 start 和 build ,改为
+> 修改`package.json`的`scripts`脚本字段,删除原先的 `start` 和 `build` ,改为
 
 ```json
 "scripts": {
@@ -34,11 +33,11 @@ npm i cross-env -D
   },
 ```
 
-> start 开头是开发模式,build 开头是打包模式,冒号后面对应的 `dev/test/pre/prod` 是对应的业务环境的`开发/测试/预测/正式环境`。
+> `start` 开头是开发模式,`build` 开头是打包模式,冒号后面对应的 `dev/test/pre/prod` 是对应的业务环境的`开发/测试/预测/正式环境`。
 
-> `process.env.NODE_ENV`环境变量webpack会自动根据设置的mode字段来给业务代码注入对应的development和prodction,这里在命令中再次设置环境变量NODE_ENV是为了在webpack和babel的配置文件中访问到。
+> `process.env.NODE_ENV`环境变量webpack会自动根据设置的mode字段来给业务代码注入对应的`development`和`prodction`,这里在命令中再次设置环境变量NODE_ENV是为了在webpack和babel的配置文件中访问到。
 
-3. 在webpack.base.js中打印一下设置的环境变量
+3. 在`webpack.base.js`中打印一下设置的环境变量
 
 ```js
 // webpack.base.js
@@ -47,7 +46,7 @@ console.log('NODE_ENV', process.env.NODE_ENV)
 console.log('BASE_ENV', process.env.BASE_ENV)
 ```
 
-> 执行npm run build:dev,可以看到打印的信息
+> 执行`npm run build:dev`,可以看到打印的信息
 
 ```
 // NODE_ENV production
