@@ -57,13 +57,40 @@ console.log('BASE_ENV', process.env.BASE_ENV)
 
 4. 修改webpack.base.js
 
+```js
+// webpack.base.js
+// ...
+const webpack = require('webpack')
+module.export = {
+  // ...
+  plugins: [
+    // ...
+    new webpack.DefinePlugin({
+      'process.env.BASE_ENV': JSON.stringify(process.env.BASE_ENV)
+    })
+  ]
+}
 
+```
 
+> 配置后会把值注入到业务代码里面去,`webpack`解析代码匹配到`process.env.BASE_ENV`,就会设置到对应的值。
+> 测试一下，在`src/index.tsx`打印一下两个环境变量
 
+```tsx
+// src/index.tsx
+// ...
+console.log('NODE_ENV', process.env.NODE_ENV)
+console.log('BASE_ENV', process.env.BASE_ENV)
+```
 
+> 执行npm run start:test,可以在浏览器控制台看到打印的信息
 
+```
+// NODE_ENV development
+// BASE_ENV test
+```
 
-
+> 当前是开发模式,业务环境是测试环境
 
 
 
