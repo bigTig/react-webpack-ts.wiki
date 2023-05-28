@@ -63,8 +63,9 @@ module.exports = {
 }
 ```
 
-5. 修改webpack.base.js, 取消postcss-loader的options配置
-```
+5. 修改`webpack.base.js`, 取消`postcss-loader`的`options`配置
+
+```js
 // webpack.base.js
 // ...
 module.exports = {
@@ -86,4 +87,6 @@ module.exports = {
   // ...
 }
 ```
+
+> 提取postcss-loader配置后,再次打包,可以看到依然可以解析css, less文件, css3对应前缀依然存在。
 
