@@ -27,7 +27,7 @@
 
 * [步骤十、babel处理js非标准语法](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%EF%BC%89babel%E5%A4%84%E7%90%86js%E9%9D%9E%E6%A0%87%E5%87%86%E8%AF%AD%E6%B3%95)
 
-* [步骤十一、复制public文件夹](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤十一、复制public文件夹](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%E4%B8%80%EF%BC%89%E5%A4%8D%E5%88%B6public%E6%96%87%E4%BB%B6%E5%A4%B9)
 
 * [步骤十二、处理图片文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
 
