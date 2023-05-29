@@ -23,7 +23,7 @@
 
 * [步骤八、配置基础版React ts环境](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%85%AB%EF%BC%89%E5%A4%84%E7%90%86css3%E5%89%8D%E7%BC%80%E5%85%BC%E5%AE%B9)
 
-* [步骤九、webpack开发环境配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤九、babel预设处理js兼容](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B9%9D%EF%BC%89babel%E9%A2%84%E8%AE%BE%E5%A4%84%E7%90%86js%E5%85%BC%E5%AE%B9)
 
 * [步骤十、初始化项目](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
 
