@@ -1,3 +1,5 @@
+# 步骤八
+
 ## 基础功能配置-处理css3前缀兼容
 
 > 虽然css3现在浏览器支持率已经很高了, 但有时候需要兼容一些低版本浏览器,需要给css3加前缀,可以借助插件来自动加前缀, [postcss-loader](https://webpack.docschina.org/loaders/postcss-loader/)就是来给css3加浏览器前缀的,
