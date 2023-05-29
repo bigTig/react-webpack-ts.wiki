@@ -31,7 +31,7 @@
 
 * [步骤十二、处理图片文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%E4%BA%8C%EF%BC%89%E5%A4%84%E7%90%86%E5%9B%BE%E7%89%87%E6%96%87%E4%BB%B6)
 
-* [步骤十三、处理字体和媒体文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%EF%BC%89babel%E5%A4%84%E7%90%86js%E9%9D%9E%E6%A0%87%E5%87%86%E8%AF%AD%E6%B3%95)
+* [步骤十三、处理字体和媒体文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%E4%B8%89%EF%BC%89%E5%A4%84%E7%90%86%E5%AD%97%E4%BD%93%E5%92%8C%E5%AA%92%E4%BD%93%E6%96%87%E4%BB%B6)
 
 * [步骤十四、复制public文件夹](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
 
