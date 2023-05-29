@@ -25,8 +25,14 @@
 
 * [步骤九、babel预设处理js兼容](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B9%9D%EF%BC%89babel%E9%A2%84%E8%AE%BE%E5%A4%84%E7%90%86js%E5%85%BC%E5%AE%B9)
 
-* [步骤十、初始化项目](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤十、babel处理js非标准语法](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%EF%BC%89babel%E5%A4%84%E7%90%86js%E9%9D%9E%E6%A0%87%E5%87%86%E8%AF%AD%E6%B3%95)
 
-* [步骤十一、配置基础版React ts环境](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤十一、复制public文件夹](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
 
-* [步骤十二、webpack开发环境配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤十二、处理图片文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+
+* [步骤十三、处理字体和媒体文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%EF%BC%89babel%E5%A4%84%E7%90%86js%E9%9D%9E%E6%A0%87%E5%87%86%E8%AF%AD%E6%B3%95)
+
+* [步骤十四、复制public文件夹](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+
+* [步骤十五、配置react模块热更新](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
