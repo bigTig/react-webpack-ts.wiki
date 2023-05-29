@@ -33,6 +33,6 @@
 
 * [步骤十三、基础功能配置-处理字体和媒体文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%E4%B8%89%EF%BC%89%E5%A4%84%E7%90%86%E5%AD%97%E4%BD%93%E5%92%8C%E5%AA%92%E4%BD%93%E6%96%87%E4%BB%B6)
 
-* [步骤十四、配置react模块热更新](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
+* [步骤十四、配置react模块热更新](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E5%8D%81%E5%9B%9B%EF%BC%89%E9%85%8D%E7%BD%AEreact%E6%A8%A1%E5%9D%97%E7%83%AD%E6%9B%B4%E6%96%B0)
 
 * [步骤十五、优化构建速度](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
