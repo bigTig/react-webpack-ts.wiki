@@ -59,7 +59,7 @@
 
 * [步骤二十六、优化构建结果文件-压缩css文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E5%85%AD%EF%BC%89%E5%8E%8B%E7%BC%A9css%E6%96%87%E4%BB%B6)
 
-* [步骤二十七、优化构建结果文件-压缩js文件]()
+* [步骤二十七、优化构建结果文件-压缩js文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E4%B8%83%EF%BC%89%E5%8E%8B%E7%BC%A9js%E6%96%87%E4%BB%B6)
 
 * [步骤二十八、优化构建结果文件-合理配置打包文件hash]()
 
