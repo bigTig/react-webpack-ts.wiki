@@ -49,7 +49,7 @@
 
 * [步骤二十一、优化构建速度-缩小模块搜索范围](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E4%B8%80%EF%BC%89%E7%BC%A9%E5%B0%8F%E6%A8%A1%E5%9D%97%E6%90%9C%E7%B4%A2%E8%8C%83%E5%9B%B4)
 
-* [步骤二十二、优化构建速度-devtool 配置]()
+* [步骤二十二、优化构建速度-devtool 配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E4%BA%8C%EF%BC%89devtool-%E9%85%8D%E7%BD%AE)
 
 * [步骤二十三、优化构建速度-其他优化配置]()
 
