@@ -57,7 +57,7 @@
 
 * [步骤二十五、优化构建结果文件-抽取css样式文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E4%BA%94%EF%BC%89%E6%8A%BD%E5%8F%96css%E6%A0%B7%E5%BC%8F%E6%96%87%E4%BB%B6)
 
-* [步骤二十六、优化构建结果文件-压缩css文件]()
+* [步骤二十六、优化构建结果文件-压缩css文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%E5%8D%81%E5%85%AD%EF%BC%89%E5%8E%8B%E7%BC%A9css%E6%96%87%E4%BB%B6)
 
 * [步骤二十七、优化构建结果文件-压缩js文件]()
 
