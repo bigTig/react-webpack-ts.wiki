@@ -67,9 +67,9 @@ export default App
 
 > 在两个输入框分别输入内容后,修改App.tsx中h2标签的文本,会发现在不刷新浏览器的情况下,页面内容进行了热更新,并且react组件状态也会保留。
 
-![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/4f93d805-c3b7-4d6f-9d34-b551c39f43b5)
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/4588ad50-ae58-4acb-af12-fd044f12f2b8)
 
-![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/b46761c7-88ab-48c5-8f6a-57dc0f9bb8a9)
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/b055824b-106f-4e1c-8cd5-3d29c27eb182)
 
 > 新增或者删除页面hooks时,热更新时组件状态不会保留。
 
