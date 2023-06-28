@@ -9,7 +9,7 @@
 
 * [步骤一、初始化项目](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%80%EF%BC%89%E5%88%9D%E5%A7%8B%E5%8C%96%E9%A1%B9%E7%9B%AE)
 
-* [步骤二、配置基础环境-webpack公共配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%EF%BC%89%E9%85%8D%E7%BD%AE%E5%9F%BA%E7%A1%80%E7%89%88React-ts%E7%8E%AF%E5%A2%83)
+* [步骤二、配置基础环境-webpack公共配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%BA%8C%EF%BC%89webpack%E5%85%AC%E5%85%B1%E9%85%8D%E7%BD%AE)
 
 * [步骤三、配置基础环境-webpack开发环境配置](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%EF%BC%89webpack%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
