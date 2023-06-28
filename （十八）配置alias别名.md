@@ -39,23 +39,34 @@ module.export = {
 3. src/App.tsx可以修改为
 
 ```tsx
-import React from 'react'
-import smallImg from '@/assets/imgs/5kb.png'
-import bigImg from '@/assets/imgs/22kb.png'
-import '@/app.css'
+import smallImg from '@/assets/images/2021logo.svg'
+import bigImg from '@/assets/images/snipaste.jpg'
+import React, { useState } from 'react'
 import '@/app.less'
 
 function App() {
+  const [count, setCounts] = useState('')
+  const onChange = (e: any) => {
+    setCounts(e.target.value)
+  }
+
   return (
     <>
-      <img src={smallImg} alt="小于10kb的图片" />
-      <img src={bigImg} alt="大于于10kb的图片" />
-      <div className='smallImg'></div> {/* 小图片背景容器 */}
-      <div className='bigImg'></div> {/* 大图片背景容器 */}
+      <h2>修改了吧</h2>
+      <p>受控组件</p>
+      <input type="text" value={count} onChange={onChange} />
+      <br />
+      <p>非受控组件</p>
+      <input type="text" />
+      <img src={smallImg} alt="小于50kb的图片" />
+      <img src={bigImg} style={{ height: 200 }} alt="大于于10kb的图片" />
+      <div className="smallImg"></div> {/* 小图片背景容器 */}
+      <div className="bigImg"></div> {/* 大图片背景容器 */}
     </>
   )
 }
 export default App
+
 ```
 
 4. src/app.less可以修改为
@@ -63,15 +74,23 @@ export default App
 ```less
 // app.less
 #root {
-  .smallImg {
-    width: 69px;
-    height: 75px;
-    background: url('@/assets/imgs/5kb.png') no-repeat;
+  h2 {
+    color: #ff0;
+    font-size: 20px;
   }
+
+  .smallImg {
+    width: 75px;
+    height: 75px;
+    background: url('@/assets/images/2021logo.svg') no-repeat;
+    background-size: contain;
+  }
+
   .bigImg {
     width: 232px;
     height: 154px;
-    background: url('@/assets/imgs/22kb.png') no-repeat;
+    background: url('@/assets/images/snipaste.jpg') no-repeat;
+    background-size: contain;
   }
 }
 ```
