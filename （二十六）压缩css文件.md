@@ -4,7 +4,8 @@
 
 > 上面配置了打包时把css抽离为单独css文件的配置,打开打包后的文件查看,可以看到默认css是没有压缩的,需要手动配置一下压缩css的插件。
 
-![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/e05d7fdc-44c2-40cb-a2a1-9d9be6291548)
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/57784b87-ba32-405f-9d7c-dca83d8b2267)
+
 
 > 可以借助[css-minimizer-webpack-plugin](https://www.npmjs.com/package/css-minimizer-webpack-plugin)来压缩css,
 
@@ -31,3 +32,6 @@ module.exports = {
 ```
 
 > 再次执行打包就可以看到css已经被压缩了。
+
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/59a523fe-d058-424c-9966-ea9e5a8d70a7)
+
