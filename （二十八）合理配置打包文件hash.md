@@ -33,6 +33,8 @@ contenthash | 根据文件内容生成hash 值
 
 > css和图片资源媒体资源一般都是单独存在的,可以采用contenthash,只有文件本身变化后会生成新hash值。
 
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/3b1825fb-0b27-436a-bda7-ee7558f0daf9)
+
 1. 修改webpack.base.js,把js输出的文件名称格式加上chunkhash,把css和图片媒体资源输出格式加上contenthash
 
 ```js
@@ -93,4 +95,6 @@ module.exports = merge(baseConfig, {
 ```
 
 > 再次打包就可以看到文件后面的hash了
+
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/f14e21e0-855f-4e63-9fe9-c941080328f6)
 
