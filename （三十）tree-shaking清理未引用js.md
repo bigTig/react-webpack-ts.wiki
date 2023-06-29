@@ -44,7 +44,8 @@ export default App
 
 4. 执行打包,可以看到在main.js中搜索Demo,只搜索到了Demo1, 代表Demo2组件被tree-shaking移除掉了。
 
-![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/23d12ece-47f5-4fc1-8444-8771e9f94b8e)
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/4a989ea5-4037-4301-b0e0-ae5ec4e2a42a)
+
 
 
 
