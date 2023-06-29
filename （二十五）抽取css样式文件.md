@@ -66,3 +66,5 @@ module.exports = merge(baseConfig, {
 ```
 
 > 配置完成后,在开发模式css会嵌入到style标签里面,方便样式热替换,打包时会把css抽离成单独的css文件。
+
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/5c38718b-6e90-4647-998f-3bd2a8008cf0)
