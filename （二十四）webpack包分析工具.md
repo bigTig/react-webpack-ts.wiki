@@ -28,5 +28,5 @@ module.exports = smp.wrap(merge(prodConfig, {
 
 > 配置好后,执行npm run build:analy命令,打包完成后浏览器会自动打开窗口,可以看到打包文件的分析结果页面,可以看到各个文件所占的资源大小。
 
-![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/fb708264-1e5e-4abb-b3c8-f0b6504595cc)
+![image](https://github.com/bigTig/react-webpack-ts/assets/80088198/8f365ae6-12c3-4668-8600-6247a4c43c46)
 
