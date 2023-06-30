@@ -66,3 +66,24 @@ npx prettier --write .
 ```
 
 > 发现代码被格式化了.
+
+### .prettierignore
+
+> 需要忽略格式化的文件，在根目录创建 `.prettierignore` 文件
+
+```
+# Ignore artifacts:
+build/*.js
+coverage
+public
+dist
+node_modules
+prettierrc
+.DS_Store
+.eslintrc.json
+node_modules
+
+# Ignore all HTML files:
+*.html
+
+```
