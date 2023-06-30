@@ -83,6 +83,6 @@
 
 * [步骤三十八、代码美化神器-editorconfig](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E5%85%AB%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8-editorconfig)
 
-
+* [步骤三十九、代码提交规范 husky lint staged commitlint](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%B9%9D%EF%BC%89%E4%BB%A3%E7%A0%81%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83-husky---lint-staged---commitlint)
 
 
