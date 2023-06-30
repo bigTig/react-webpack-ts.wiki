@@ -75,13 +75,13 @@
 
 * [步骤三十四、优化构建结果文件-打包时生成gzip文件](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E5%9B%9B%EF%BC%89%E6%89%93%E5%8C%85%E6%97%B6%E7%94%9F%E6%88%90gzip%E6%96%87%E4%BB%B6)
 
-* [步骤三十五、代码美化神器——Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
+* [步骤三十五、代码美化神器-Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
 
-* [步骤三十五、代码美化神器——Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
+* [步骤三十六、代码美化神器-eslint详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E5%85%AD%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E5%99%A8-eslint%E8%AF%A6%E8%A7%A3)
 
-* [步骤三十五、代码美化神器——Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
+* [步骤三十五、代码美化神器-Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
 
-* [步骤三十五、代码美化神器——Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
+* [步骤三十五、代码美化神器-Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
 
 
 
