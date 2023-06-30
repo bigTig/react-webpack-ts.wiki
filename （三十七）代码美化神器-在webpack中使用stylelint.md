@@ -1,6 +1,6 @@
 # 步骤三十七
 
-## 在webpack中使用stylelint
+## 代码美化神器 在webpack中使用stylelint
 
 > 在 Stylelint v15 版本之后，Stylelint 默认关闭了所有与 prettier 相冲突的风格规则，所以不需要安装stylelint-config-prettier了。
 
