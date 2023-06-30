@@ -79,7 +79,7 @@
 
 * [步骤三十六、代码美化神器-eslint详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E5%85%AD%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E5%99%A8-eslint%E8%AF%A6%E8%A7%A3)
 
-* [步骤三十五、代码美化神器-Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
+* [步骤三十七、代码美化神器-在webpack中使用stylelint](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%B8%83%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8-%E5%9C%A8webpack%E4%B8%AD%E4%BD%BF%E7%94%A8stylelint)
 
 * [步骤三十五、代码美化神器-Prettier使用详解](https://github.com/bigTig/react-webpack-ts/wiki/%EF%BC%88%E4%B8%89%E5%8D%81%E4%BA%94%EF%BC%89%E4%BB%A3%E7%A0%81%E7%BE%8E%E5%8C%96%E7%A5%9E%E5%99%A8%E2%80%94%E2%80%94Prettier%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3)
 
